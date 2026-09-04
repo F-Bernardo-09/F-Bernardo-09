@@ -8,20 +8,20 @@
 
 ## 👨‍💻 Sobre mim
 
-Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Cajazeiras**, com formação técnica em **Administração**. Atuo como **designer gráfico** na agência **Solitu** e também como **freelancer**, além de estar na **Loopis** como Trainee Comercial, desenvolvendo soluções criativas e visuais para marcas e projetos digitais.
+Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Cajazeiras**, com formação técnica em **Administração**. Atuo como **designer gráfico** na agência **Solitu** e também como **freelancer**, além de estar na **Loopis** como Consultor Comercial, desenvolvendo soluções criativas e visuais para marcas e projetos digitais.
 
 ## 🚀 Experiências
 
 - 🎨 **Designer Freelancer – Solitu - Creative Agency**
-- 🎨 **Trainee Consultor Comercial – Loopis**
+- 🎨 **Consultor Comercial – Loopis**
 - 💼 **Freelancer** - Identidades Visuais, Social Media, UI/UX Design
 
 ## 💻 Tecnologias
 
-- **Design & Mídia:** Photoshop, Illustrator, Canva, CapCut, Figma 
-- **Programação:** HTML, CSS, JavaScript, Python, C 
-- **Estudando:** TypeScript, Node.JS, SQL, React
-- **Ferramentas:** GitHub, VS Code, Notion, Microsoft Teams  
+- **Design & Mídia:** Photoshop, Illustrator, Figma, CapCut 
+- **Programação:** React, TypeScript, JavaScript, HTML, CSS, SQL, Python, C 
+- **Estudando:** Node.JS, Next.js, Angular, Tailwind CSS 
+- **Ferramentas:** Git, GitHub, VS Code, Docker, Notion, Trello, Microsoft Teams  
 
 ## 📊 GitHub Stats
 
@@ -39,7 +39,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Cajaz
 
 ## 🌱 Foco atual
 
-Buscando equilibrar **design** e **programação**, com interesse em UI/UX, desenvolvimento front-end e gestão de projetos. Sempre explorando novas tecnologias e metodologias para criar soluções funcionais e esteticamente agradáveis.
+Focado em **desenvolvimento front-end**, aprofundando **React** e **TypeScript**, com os olhos em ecossistemas mais modernos como **Next.js**, **Angular** e **Tailwind CSS**.
 
 ---
 
