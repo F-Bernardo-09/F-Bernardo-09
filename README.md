@@ -1,46 +1,28 @@
-# 👋 Olá, sou Bernardo Alencar!
+# git commit -m "Bernardo Alencar"
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bernardo-alencar/)
-[![Behance](https://img.shields.io/badge/-Behance-1769ff?style=flat-square&logo=behance&logoColor=white)](https://www.behance.net/bernardoalencar1)
-[![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/f.bernardo.09/)
+## Sobre mim
 
-![Profile Views](https://komarev.com/ghpvc/?username=F-Bernardo-09&color=0A66C2&style=flat-square)
+Estudante de **Análise e Desenvolvimento de Sistemas** no **IFSertãoPB - Campus Cajazeiras**, com formação técnica em **Administração**. Sou **desenvolvedor front-end**, trabalho principalmente com **React** e **TypeScript**, e comecei pelo design gráfico.
 
-## 👨‍💻 Sobre mim
+Atuo como **designer freelancer** na agência **Solitu**, de Portugal, como **Consultor Comercial** na **Loopis Jr.**, fazendo a ponte entre clientes e equipe de desenvolvimento, e como **artista 2D e UI designer** na **Pipe&Cap Games**.
 
-Estudante de **Análise e Desenvolvimento de Sistemas** no **IFPB - Campus Cajazeiras**, com formação técnica em **Administração**. Atuo como **designer gráfico** na agência **Solitu** e também como **freelancer**, além de estar na **Loopis** como Consultor Comercial, desenvolvendo soluções criativas e visuais para marcas e projetos digitais.
+Também participo de projetos acadêmicos e em equipe nas áreas de **agtech**, **jogos** e **plataformas web**. Com eles, fui finalista do **14º Campus Mobile**, programa do Instituto Claro em parceria com a Poli-USP, e, com a minha equipe de jogos, recebi o troféu de Melhor Trajetória no **Game Dev Quest**, circuito de jogos independentes do Governo da Paraíba, realizado pela Secties em parceria com a Fapesq. Essa mistura de tecnologia, design e negócio me dá visão de produto além do código.
 
-## 🚀 Experiências
+## Tecnologias
 
-- 🎨 **Designer Freelancer – Solitu - Creative Agency**
-- 🎨 **Consultor Comercial – Loopis**
-- 💼 **Freelancer** - Identidades Visuais, Social Media, UI/UX Design
+**Front-end**
 
-## 💻 Tecnologias
+[![Front-end](https://skillicons.dev/icons?i=react,ts,js,html,css,sass,tailwind,styledcomponents,vite)](https://skillicons.dev)
 
-- **Design & Mídia:** Photoshop, Illustrator, Figma, CapCut 
-- **Programação:** React, TypeScript, JavaScript, HTML, CSS, SQL, Python, C 
-- **Estudando:** Node.JS, Next.js, Angular, Tailwind CSS 
-- **Ferramentas:** Git, GitHub, VS Code, Docker, Notion, Trello, Microsoft Teams  
+**Back-end e banco de dados**
 
-## 📊 GitHub Stats
+[![Back-end e banco de dados](https://skillicons.dev/icons?i=nodejs,express,java,python,postgres,mysql,mongodb,supabase,redis)](https://skillicons.dev)
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=F-Bernardo-09&show_icons=true&theme=tokyonight&include_all_commits=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=F-Bernardo-09&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+**Ferramentas e deploy**
 
-## 🎯 Projetos em andamento
+[![Ferramentas e deploy](https://skillicons.dev/icons?i=git,github,githubactions,docker,vercel,netlify,vscode,figma)](https://skillicons.dev)
 
-- 🌱  **Verde Árido** — Em fase de construção e refinamento.
-- 🛡️ **Guardiões da Bandeira** — Desenvolvimento de mecânicas e conceitos em curso.
-- 💼 **Website pessoal** — Estruturando minha presença digital (breve online).
+## Onde saber mais
 
-
-## 🌱 Foco atual
-
-Focado em **desenvolvimento front-end**, aprofundando **React** e **TypeScript**, com os olhos em ecossistemas mais modernos como **Next.js**, **Angular** e **Tailwind CSS**.
-
----
-
-> *Aberto a colaborações, projetos criativos e oportunidades de aprendizado.*
+[![Website](https://img.shields.io/badge/Website-bernardo--alencar.dev-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://bernardo-alencar.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-bernardo--alencar-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/bernardo-alencar/)
